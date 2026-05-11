@@ -1,0 +1,201 @@
+id_oficina,nome,cidade,uf,plano,data_cadastro,data_atualizacao,status
+OF-0001,Mecânica Vila Mariana,Campinas,SP,Bronze,2024-04-24,2024-04-24,ativa
+OF-0002,Mecânica Leste,Campinas,SP,Gold,2024-02-14,2024-02-14,ativa
+OF-0003,Auto Center Vila Mariana,Rio de Janeiro,RJ,Bronze,2024-09-15,2024-09-15,ativa
+OF-0004,RodaCar Moema,Campinas,SP,Silver,2024-10-06,2024-10-06,ativa
+OF-0005,Premium Motors do João,Porto Alegre,RS,Gold,2024-01-04,2024-01-04,ativa
+OF-0006,Garage Norte,Recife,PE,Bronze,2024-03-20,2024-03-20,ativa
+OF-0007,Servi-Car Tatuapé,Rio de Janeiro,RJ,Bronze,2024-07-02,2024-07-02,ativa
+OF-0008,TurboMec Liberdade,São Paulo,SP,Silver,2024-10-01,2024-10-01,ativa
+OF-0009,AutoFix Centro,Brasília,DF,Bronze,2024-11-17,2024-11-17,ativa
+OF-0010,Servi-Car do João,Curitiba,PR,Silver,2024-01-24,2024-01-24,ativa
+OF-0011,Centro Automotivo Centro,Curitiba,PR,Gold,2024-07-13,2024-07-13,ativa
+OF-0012,Servi-Car Lapa,Salvador,BA,Bronze,2024-12-09,2024-12-09,ativa
+OF-0013,Mecânica do Pedro,Manaus,AM,Bronze,2024-05-05,2024-05-05,ativa
+OF-0014,AutoFix Liberdade,Manaus,AM,Silver,2024-04-22,2024-04-22,ativa
+OF-0015,Auto Center Ipiranga,São Paulo,SP,Gold,2024-07-24,2024-07-24,ativa
+OF-0016,Oficina do João,Campinas,SP,Bronze,2024-12-01,2024-12-01,ativa
+OF-0017,Premium Motors Pinheiros,Porto Alegre,RS,Bronze,2024-10-14,2024-10-14,ativa
+OF-0018,TurboMec Jardins,Goiânia,GO,Bronze,2024-04-22,2024-04-22,ativa
+OF-0019,Garage Aclimação,Fortaleza,CE,Bronze,2024-01-25,2024-01-25,ativa
+OF-0020,Garage do Carlos,Belo Horizonte,MG,Silver,2024-08-04,2024-08-04,ativa
+OF-0021,AutoFix Itaim,Goiânia,GO,Gold,2024-09-27,2024-09-27,ativa
+OF-0022,RodaCar Vila Mariana,Manaus,AM,Silver,2024-12-15,2024-12-15,ativa
+OF-0023,Centro Automotivo do Carlos,Salvador,BA,Bronze,2024-08-10,2024-08-10,ativa
+OF-0024,Auto Center Sul,Campinas,SP,Bronze,2024-09-13,2024-09-13,ativa
+OF-0025,RodaCar Tatuapé,Manaus,AM,Bronze,2024-11-23,2024-11-23,ativa
+OF-0026,Oficina Pinheiros,Salvador,BA,Silver,2024-10-03,2024-10-03,ativa
+OF-0027,RodaCar Vila Mariana,Goiânia,GO,Bronze,2024-01-10,2024-01-10,ativa
+OF-0028,Servi-Car Brooklin,Curitiba,PR,Bronze,2024-10-17,2024-10-17,ativa
+OF-0029,Mecânica Sul,Fortaleza,CE,Gold,2024-09-29,2024-09-29,ativa
+OF-0030,Garage Leste,Fortaleza,CE,Gold,2024-03-25,2024-03-25,ativa
+OF-0031,TurboMec Jardins,Curitiba,PR,Gold,2024-12-19,2024-12-19,ativa
+OF-0032,Centro Automotivo Itaim,Manaus,AM,Silver,2024-08-12,2024-08-12,ativa
+OF-0033,Premium Motors Tatuapé,Curitiba,PR,Bronze,2024-06-22,2024-07-30,ativa
+OF-0034,Mecânica Norte,Manaus,AM,Bronze,2024-02-04,2024-02-04,ativa
+OF-0035,Servi-Car Centro,Brasília,DF,Bronze,2024-12-08,2024-12-08,ativa
+OF-0036,RodaCar Pinheiros,Campinas,SP,Gold,2024-10-19,2024-10-19,ativa
+OF-0037,Oficina Saúde,Recife,PE,Bronze,2024-02-19,2024-02-19,ativa
+OF-0038,Servi-Car Jardins,Recife,PE,Bronze,2024-01-28,2024-01-28,ativa
+OF-0039,Mecânica Santana,Recife,PE,Silver,2024-02-25,2024-02-25,ativa
+OF-0040,Oficina Penha,Fortaleza,CE,Bronze,2024-04-03,2024-04-03,ativa
+OF-0041,Oficina Centro,Fortaleza,CE,Gold,2024-10-08,2025-02-01,ativa
+OF-0042,AutoFix Saúde,Fortaleza,CE,Bronze,2024-07-24,2024-07-24,ativa
+OF-0043,Garage Itaim,São Paulo,SP,Gold,2024-05-15,2024-05-15,ativa
+OF-0044,Premium Motors Brooklin,Recife,PE,Silver,2024-10-11,2024-10-11,ativa
+OF-0045,Premium Motors Pinheiros,Curitiba,PR,Bronze,2024-01-30,2024-01-30,ativa
+OF-0046,RodaCar Santana,Campinas,SP,Bronze,2024-01-26,2024-01-26,ativa
+OF-0047,RodaCar Aclimação,Belo Horizonte,MG,Bronze,2024-09-17,2024-12-26,ativa
+OF-0048,Oficina Itaim,Rio de Janeiro,RJ,Gold,2024-10-18,2024-10-18,ativa
+OF-0049,TurboMec Santana,Goiânia,GO,Bronze,2024-12-02,2024-12-02,ativa
+OF-0050,RodaCar Mooca,Porto Alegre,RS,Bronze,2024-06-09,2024-06-09,ativa
+OF-0051,AutoFix Pinheiros,Manaus,AM,Silver,2024-08-22,2024-08-22,ativa
+OF-0052,Mecânica Vila Mariana,Fortaleza,CE,Silver,2024-10-15,2024-10-15,ativa
+OF-0053,Mecânica Penha,Curitiba,PR,Silver,2024-03-08,2024-03-08,ativa
+OF-0054,Mecânica Ipiranga,Salvador,BA,Bronze,2024-08-12,2024-08-12,ativa
+OF-0055,Centro Automotivo do Pedro,Manaus,AM,Silver,2024-12-07,2024-12-07,ativa
+OF-0056,Centro Automotivo Leste,Rio de Janeiro,RJ,Gold,2024-03-09,2024-03-09,ativa
+OF-0057,Mecânica Sul,Brasília,DF,Bronze,2024-05-24,2024-05-24,ativa
+OF-0058,Servi-Car Moema,Manaus,AM,Silver,2024-05-15,2024-05-15,ativa
+OF-0059,Centro Automotivo Santana,Rio de Janeiro,RJ,Silver,2024-05-21,2025-11-28,ativa
+OF-0060,RodaCar Norte,Recife,PE,Silver,2024-02-27,2025-04-11,ativa
+OF-0061,TurboMec Penha,Belo Horizonte,MG,Bronze,2024-01-22,2024-01-22,ativa
+OF-0062,Auto Center Bela Vista,Curitiba,PR,Silver,2024-12-07,2024-12-07,ativa
+OF-0063,RodaCar Jardins,Goiânia,GO,Silver,2024-05-01,2024-05-01,ativa
+OF-0064,Garage Jardins,São Paulo,SP,Bronze,2024-06-19,2024-06-19,ativa
+OF-0065,AutoFix Leste,Campinas,SP,Gold,2024-05-16,2024-05-16,ativa
+OF-0066,Mecânica Itaim,São Paulo,SP,Gold,2024-04-23,2024-04-23,ativa
+OF-0067,Premium Motors Bela Vista,Porto Alegre,RS,Gold,2024-04-26,2024-04-26,ativa
+OF-0068,Oficina Itaim,Salvador,BA,Bronze,2024-02-05,2024-02-05,ativa
+OF-0069,Centro Automotivo Bela Vista,Manaus,AM,Silver,2024-12-13,2024-12-13,ativa
+OF-0070,RodaCar Mooca,São Paulo,SP,Bronze,2024-05-13,2024-05-13,ativa
+OF-0071,Centro Automotivo Santana,Rio de Janeiro,RJ,Silver,2024-06-25,2024-06-25,ativa
+OF-0072,Servi-Car Jardins,Goiânia,GO,Gold,2024-02-29,2024-02-29,ativa
+OF-0073,TurboMec Moema,Porto Alegre,RS,Bronze,2024-08-11,2024-11-21,ativa
+OF-0074,Servi-Car do Pedro,Salvador,BA,Silver,2024-03-04,2024-03-04,ativa
+OF-0075,Centro Automotivo Aclimação,Porto Alegre,RS,Silver,2024-06-16,2024-06-16,ativa
+OF-0076,Centro Automotivo Penha,Belo Horizonte,MG,Bronze,2024-12-06,2024-12-06,ativa
+OF-0077,Garage do Pedro,Goiânia,GO,Bronze,2024-10-07,2024-10-07,ativa
+OF-0078,Centro Automotivo Brooklin,Curitiba,PR,Bronze,2024-10-23,2024-10-23,ativa
+OF-0079,Servi-Car Bom Retiro,Fortaleza,CE,Bronze,2024-04-19,2024-04-19,ativa
+OF-0080,Garage Leste,Rio de Janeiro,RJ,Bronze,2024-12-05,2024-12-05,ativa
+OF-0081,Servi-Car Centro,Curitiba,PR,Silver,2024-04-25,2024-04-25,ativa
+OF-0082,Garage Vila Mariana,São Paulo,SP,Bronze,2024-08-31,2024-08-31,ativa
+OF-0083,Mecânica Bom Retiro,Recife,PE,Gold,2024-10-21,2024-10-21,ativa
+OF-0084,AutoFix Saúde,Recife,PE,Bronze,2024-12-01,2024-12-01,ativa
+OF-0085,Mecânica Jardins,Curitiba,PR,Bronze,2024-12-22,2024-12-22,ativa
+OF-0086,Auto Center Penha,Curitiba,PR,Gold,2024-03-03,2024-03-03,ativa
+OF-0087,Premium Motors Leste,Brasília,DF,Gold,2024-10-31,2024-10-31,ativa
+OF-0088,Premium Motors do Pedro,Campinas,SP,Gold,2024-08-06,2024-08-06,ativa
+OF-0089,RodaCar Bom Retiro,Belo Horizonte,MG,Silver,2024-08-31,2024-08-31,ativa
+OF-0090,Oficina do Carlos,Porto Alegre,RS,Silver,2024-09-23,2024-09-23,ativa
+OF-0091,Oficina Liberdade,Fortaleza,CE,Bronze,2024-05-26,2024-05-26,ativa
+OF-0092,Servi-Car Mooca,Brasília,DF,Bronze,2024-03-18,2024-03-18,ativa
+OF-0093,Garage Norte,Curitiba,PR,Bronze,2024-07-27,2024-07-27,ativa
+OF-0094,Premium Motors Jardins,São Paulo,SP,Bronze,2024-08-03,2024-08-03,ativa
+OF-0095,TurboMec Norte,São Paulo,SP,Gold,2024-10-21,2024-10-21,ativa
+OF-0096,Auto Center Bela Vista,Porto Alegre,RS,Silver,2024-08-02,2024-08-02,ativa
+OF-0097,RodaCar do Pedro,Curitiba,PR,Bronze,2024-05-19,2024-05-19,ativa
+OF-0098,Auto Center Itaim,Salvador,BA,Silver,2024-07-26,2024-07-26,ativa
+OF-0099,Premium Motors Pinheiros,Goiânia,GO,Silver,2024-07-20,2024-07-20,ativa
+OF-0100,Auto Center Centro,Manaus,AM,Bronze,2024-08-24,2024-08-24,ativa
+OF-0101,Centro Automotivo Itaim,Salvador,BA,Bronze,2024-06-16,2024-06-16,ativa
+OF-0102,AutoFix Liberdade,Recife,PE,Bronze,2024-02-11,2024-02-11,ativa
+OF-0103,RodaCar Santana,Salvador,BA,Bronze,2024-02-05,2024-02-05,ativa
+OF-0104,Auto Center Vila Mariana,Curitiba,PR,Bronze,2024-01-11,2024-01-11,ativa
+OF-0105,Oficina Pinheiros,Fortaleza,CE,Silver,2024-10-15,2024-10-15,ativa
+OF-0106,Premium Motors Norte,Porto Alegre,RS,Silver,2024-03-26,2024-03-26,ativa
+OF-0107,Mecânica Lapa,Porto Alegre,RS,Bronze,2024-01-14,2024-01-14,ativa
+OF-0108,TurboMec Leste,Recife,PE,Bronze,2024-04-11,2025-03-16,ativa
+OF-0109,TurboMec Tatuapé,Goiânia,GO,Silver,2024-06-26,2024-06-26,ativa
+OF-0110,Servi-Car Centro,Brasília,DF,Silver,2024-01-07,2024-01-07,ativa
+OF-0111,Premium Motors Tatuapé,Recife,PE,Gold,2024-11-21,2024-11-21,ativa
+OF-0112,Premium Motors Norte,Belo Horizonte,MG,Bronze,2024-09-24,2024-09-24,ativa
+OF-0113,Centro Automotivo do Pedro,Brasília,DF,Silver,2024-08-26,2024-08-26,ativa
+OF-0114,TurboMec Liberdade,Salvador,BA,Gold,2024-02-14,2024-02-14,ativa
+OF-0115,Premium Motors Ipiranga,Fortaleza,CE,Silver,2024-12-08,2024-12-08,ativa
+OF-0116,Auto Center Saúde,Salvador,BA,Bronze,2024-04-18,2024-04-18,ativa
+OF-0117,Centro Automotivo Mooca,Porto Alegre,RS,Gold,2024-12-25,2024-12-25,ativa
+OF-0118,RodaCar Vila Mariana,Brasília,DF,Gold,2024-02-13,2024-02-13,ativa
+OF-0119,AutoFix Saúde,Brasília,DF,Silver,2024-12-19,2024-12-19,ativa
+OF-0120,Premium Motors Bom Retiro,São Paulo,SP,Bronze,2024-04-23,2024-04-23,ativa
+OF-0121,Oficina Brooklin,Manaus,AM,Silver,2024-08-30,2024-08-30,ativa
+OF-0122,Servi-Car Jardins,Campinas,SP,Silver,2024-06-29,2024-06-29,ativa
+OF-0123,Centro Automotivo Brooklin,Porto Alegre,RS,Bronze,2024-04-08,2024-04-08,ativa
+OF-0124,RodaCar Norte,Belo Horizonte,MG,Bronze,2024-09-04,2024-09-04,ativa
+OF-0125,TurboMec Aclimação,Goiânia,GO,Bronze,2024-02-21,2024-02-21,ativa
+OF-0126,Centro Automotivo Ipiranga,Salvador,BA,Bronze,2024-01-08,2024-01-08,ativa
+OF-0127,Garage Liberdade,São Paulo,SP,Gold,2024-10-10,2024-10-10,ativa
+OF-0128,Garage do Carlos,Fortaleza,CE,Bronze,2024-01-07,2024-01-07,ativa
+OF-0129,Premium Motors Saúde,Fortaleza,CE,Bronze,2024-01-27,2024-01-27,ativa
+OF-0130,Premium Motors Tatuapé,Rio de Janeiro,RJ,Bronze,2024-02-07,2024-02-07,ativa
+OF-0131,Auto Center Pinheiros,Belo Horizonte,MG,Gold,2024-06-04,2025-09-04,ativa
+OF-0132,TurboMec do Pedro,Goiânia,GO,Bronze,2024-09-24,2024-09-24,ativa
+OF-0133,Premium Motors Brooklin,Goiânia,GO,Gold,2024-06-05,2024-06-05,ativa
+OF-0134,Auto Center do Pedro,Campinas,SP,Bronze,2024-04-16,2024-04-16,ativa
+OF-0135,Centro Automotivo Leste,Rio de Janeiro,RJ,Bronze,2024-03-29,2024-03-29,ativa
+OF-0136,Garage Vila Mariana,Recife,PE,Bronze,2024-10-31,2024-10-31,ativa
+OF-0137,Auto Center Ipiranga,Porto Alegre,RS,Silver,2024-12-25,2024-12-25,ativa
+OF-0138,Mecânica Leste,Curitiba,PR,Gold,2024-11-16,2024-11-16,ativa
+OF-0139,Oficina Jardins,Rio de Janeiro,RJ,Silver,2024-11-27,2024-11-27,ativa
+OF-0140,Centro Automotivo Pinheiros,Rio de Janeiro,RJ,Bronze,2024-06-06,2024-06-06,ativa
+OF-0141,TurboMec Brooklin,Fortaleza,CE,Bronze,2024-12-18,2024-12-18,ativa
+OF-0142,AutoFix Liberdade,Brasília,DF,Silver,2024-08-12,2025-08-08,ativa
+OF-0143,TurboMec Liberdade,São Paulo,SP,Bronze,2024-12-11,2024-12-11,ativa
+OF-0144,TurboMec do João,São Paulo,SP,Gold,2024-12-10,2024-12-10,ativa
+OF-0145,TurboMec Santana,Belo Horizonte,MG,Bronze,2024-11-29,2024-11-29,ativa
+OF-0146,Centro Automotivo Lapa,Goiânia,GO,Bronze,2024-09-08,2024-09-08,ativa
+OF-0147,Premium Motors Bela Vista,Recife,PE,Bronze,2024-12-09,2024-12-09,ativa
+OF-0148,Garage Mooca,Recife,PE,Silver,2024-05-27,2024-05-27,ativa
+OF-0149,AutoFix Penha,São Paulo,SP,Bronze,2024-06-10,2024-06-10,ativa
+OF-0150,Mecânica Itaim,Brasília,DF,Gold,2024-01-01,2024-01-01,ativa
+OF-0151,RodaCar Bom Retiro,Recife,PE,Bronze,2024-09-22,2024-09-22,ativa
+OF-0152,Premium Motors do Carlos,Fortaleza,CE,Silver,2024-04-14,2024-04-14,ativa
+OF-0153,Garage Brooklin,Fortaleza,CE,Gold,2024-09-05,2024-09-05,ativa
+OF-0154,TurboMec Ipiranga,Campinas,SP,Bronze,2024-10-09,2026-04-01,ativa
+OF-0155,Mecânica do Carlos,Belo Horizonte,MG,Bronze,2024-05-29,2024-05-29,ativa
+OF-0156,Centro Automotivo Jardins,Fortaleza,CE,Gold,2024-05-04,2024-05-04,ativa
+OF-0157,Garage Itaim,Curitiba,PR,Gold,2024-09-17,2024-09-17,ativa
+OF-0158,Garage Centro,Porto Alegre,RS,Silver,2024-07-31,2024-07-31,ativa
+OF-0159,RodaCar Liberdade,São Paulo,SP,Bronze,2024-06-01,2024-06-01,ativa
+OF-0160,TurboMec Leste,Fortaleza,CE,Gold,2024-08-16,2024-08-16,ativa
+OF-0161,Servi-Car Mooca,Brasília,DF,Silver,2024-07-12,2024-07-12,ativa
+OF-0162,Servi-Car Moema,Campinas,SP,Bronze,2024-07-15,2024-07-15,ativa
+OF-0163,AutoFix Santana,Salvador,BA,Silver,2024-12-27,2024-12-27,ativa
+OF-0164,AutoFix Itaim,Manaus,AM,Silver,2024-11-29,2024-11-29,ativa
+OF-0165,Premium Motors Santana,Belo Horizonte,MG,Silver,2024-10-29,2024-10-29,ativa
+OF-0166,Mecânica Bom Retiro,Rio de Janeiro,RJ,Silver,2024-08-21,2025-02-26,ativa
+OF-0167,Mecânica Saúde,Porto Alegre,RS,Bronze,2024-12-20,2024-12-20,ativa
+OF-0168,Mecânica Mooca,Manaus,AM,Gold,2024-07-13,2024-07-13,ativa
+OF-0169,Premium Motors Penha,São Paulo,SP,Silver,2024-04-30,2024-04-30,ativa
+OF-0170,Centro Automotivo Ipiranga,Campinas,SP,Bronze,2024-02-20,2024-02-20,ativa
+OF-0171,Mecânica Bom Retiro,Belo Horizonte,MG,Silver,2024-01-15,2025-03-04,ativa
+OF-0172,AutoFix Pinheiros,Curitiba,PR,Silver,2024-10-16,2024-10-16,ativa
+OF-0173,Garage Lapa,Belo Horizonte,MG,Bronze,2024-07-14,2024-07-14,ativa
+OF-0174,Oficina Saúde,Goiânia,GO,Bronze,2024-08-24,2024-08-24,ativa
+OF-0175,Premium Motors Liberdade,Manaus,AM,Bronze,2024-08-26,2024-08-26,ativa
+OF-0176,RodaCar Lapa,Rio de Janeiro,RJ,Bronze,2024-06-25,2024-06-25,ativa
+OF-0177,Centro Automotivo do Carlos,Recife,PE,Silver,2024-08-21,2024-08-21,ativa
+OF-0178,Oficina Itaim,Fortaleza,CE,Bronze,2024-07-14,2024-07-14,ativa
+OF-0179,TurboMec Brooklin,Campinas,SP,Bronze,2024-12-03,2024-12-03,ativa
+OF-0180,Auto Center do João,Manaus,AM,Silver,2024-01-26,2024-01-26,ativa
+OF-0181,Premium Motors Brooklin,Curitiba,PR,Silver,2024-06-29,2024-06-29,ativa
+OF-0182,Oficina do Pedro,Porto Alegre,RS,Silver,2024-12-03,2024-12-03,ativa
+OF-0183,Garage do Carlos,Rio de Janeiro,RJ,Gold,2024-11-26,2025-08-24,ativa
+OF-0184,Centro Automotivo Mooca,Campinas,SP,Bronze,2024-04-12,2024-04-12,ativa
+OF-0185,RodaCar Bela Vista,Brasília,DF,Silver,2024-05-19,2024-05-19,ativa
+OF-0186,Centro Automotivo Saúde,Porto Alegre,RS,Silver,2024-06-22,2024-06-22,ativa
+OF-0187,Premium Motors Centro,Belo Horizonte,MG,Silver,2024-04-25,2024-04-25,ativa
+OF-0188,AutoFix Penha,Salvador,BA,Bronze,2024-07-21,2025-05-16,ativa
+OF-0189,TurboMec Itaim,Manaus,AM,Gold,2024-02-25,2024-02-25,ativa
+OF-0190,Premium Motors Vila Mariana,Goiânia,GO,Gold,2024-10-14,2024-10-14,ativa
+OF-0191,TurboMec Ipiranga,Manaus,AM,Bronze,2024-08-25,2024-08-25,ativa
+OF-0192,Centro Automotivo do Carlos,Recife,PE,Bronze,2024-01-24,2024-01-24,ativa
+OF-0193,Centro Automotivo Saúde,Rio de Janeiro,RJ,Bronze,2024-10-02,2024-10-02,ativa
+OF-0194,Premium Motors Bela Vista,Manaus,AM,Gold,2024-12-22,2024-12-22,ativa
+OF-0195,AutoFix do João,Campinas,SP,Silver,2024-07-31,2024-07-31,ativa
+OF-0196,Premium Motors do Pedro,Recife,PE,Gold,2024-05-23,2025-11-16,ativa
+OF-0197,Servi-Car Penha,Manaus,AM,Bronze,2024-07-22,2024-07-22,ativa
+OF-0198,Mecânica Bom Retiro,Rio de Janeiro,RJ,Silver,2024-11-24,2024-11-24,ativa
+OF-0199,Auto Center Santana,Salvador,BA,Bronze,2024-03-05,2024-03-05,ativa
+OF-0200,Oficina Centro,Brasília,DF,Bronze,2024-04-20,2024-04-20,ativa

@@ -1,0 +1,19 @@
+id_oficina,nome,cidade,uf,plano,data_inicio_validade,data_fim_validade
+OF-0033,Premium Motors Tatuapé,Goiânia,GO,Bronze,2024-06-22,2024-07-29
+OF-0041,Oficina Centro,Rio de Janeiro,RJ,Bronze,2024-10-08,2025-01-31
+OF-0047,RodaCar Aclimação,Rio de Janeiro,RJ,Gold,2024-09-17,2024-12-25
+OF-0059,Centro Automotivo Santana,Belo Horizonte,MG,Gold,2024-05-21,2025-03-15
+OF-0059,Centro Automotivo Santana,Belo Horizonte,MG,Gold,2025-03-16,2025-11-27
+OF-0060,RodaCar Norte,Brasília,DF,Bronze,2024-02-27,2025-04-10
+OF-0073,TurboMec Moema,Salvador,BA,Silver,2024-08-11,2024-11-20
+OF-0108,TurboMec Leste,Rio de Janeiro,RJ,Gold,2024-04-11,2025-03-15
+OF-0131,Auto Center Pinheiros,Rio de Janeiro,RJ,Gold,2024-06-04,2025-09-03
+OF-0142,AutoFix Liberdade,Recife,PE,Gold,2024-08-12,2025-08-07
+OF-0154,TurboMec Ipiranga,Rio de Janeiro,RJ,Bronze,2024-10-09,2026-03-31
+OF-0166,Mecânica Bom Retiro,Recife,PE,Gold,2024-08-21,2025-02-25
+OF-0171,Mecânica Bom Retiro,Porto Alegre,RS,Silver,2024-01-15,2025-03-03
+OF-0183,Garage do Carlos,São Paulo,SP,Gold,2024-11-26,2025-06-30
+OF-0183,Garage do Carlos,Campinas,SP,Bronze,2025-07-01,2025-08-23
+OF-0188,AutoFix Penha,Fortaleza,CE,Silver,2024-07-21,2025-05-15
+OF-0196,Premium Motors do Pedro,Curitiba,PR,Silver,2024-05-23,2025-09-20
+OF-0196,Premium Motors do Pedro,Curitiba,PR,Silver,2025-09-21,2025-11-15

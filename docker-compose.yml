@@ -1,0 +1,65 @@
+services:
+
+  postgres:
+    image: postgres:16-alpine
+    container_name: mobato-postgres
+    environment:
+      POSTGRES_DB: mobato
+      POSTGRES_USER: mobato_user
+      POSTGRES_PASSWORD: mobato_pass
+      # PostgreSQL 16 default lc_collate é "en_US.utf8" — bom para nossa carga
+      TZ: America/Sao_Paulo
+    ports:
+      - "5432:5432"
+    volumes:
+      # Scripts de inicialização rodam em ordem alfabética na primeira subida
+      - ./init:/docker-entrypoint-initdb.d:ro
+      # Os CSVs precisam estar acessíveis pelo \copy do init.sql
+      - ./data:/seed:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mobato_user -d mobato"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+    restart: unless-stopped
+
+  spark:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.spark
+    container_name: mobato-spark
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      # Variáveis usadas pelo pipeline
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: "5432"
+      POSTGRES_DB: mobato
+      POSTGRES_USER: mobato_user
+      POSTGRES_PASSWORD: mobato_pass
+      # Tuning Spark — valores conservadores para máquina de candidato
+      SPARK_DRIVER_MEMORY: 2g
+      SPARK_EXECUTOR_MEMORY: 2g
+      PYTHONDONTWRITEBYTECODE: "1"
+      PYTHONUNBUFFERED: "1"
+    volumes:
+      # Código do candidato: tudo em /workspace
+      - ./src:/workspace/src
+      - ./tests:/workspace/tests
+      - ./pyproject.toml:/workspace/pyproject.toml
+      - ./Makefile:/workspace/Makefile
+      # Saída do pipeline (Delta) persistida no host para inspeção
+      - ./output:/workspace/output
+    working_dir: /workspace
+    # Comando default: shell interativo. O candidato roda comandos via make.
+    command: ["tail", "-f", "/dev/null"]
+    restart: unless-stopped
+
+# Notas operacionais:
+# - Postgres 16-alpine sobe em ~5s. Imagem multi-arch (Intel + ARM nativo).
+# - Spark é construído localmente (Dockerfile.spark) para incluir Delta + JDBC drivers.
+# - 'depends_on' com 'condition: service_healthy' garante que Spark só sobe
+#   depois do Postgres responder a pg_isready.
+# - 'restart: unless-stopped' evita que falhas durante desenvolvimento parem tudo.

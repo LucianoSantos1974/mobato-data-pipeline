@@ -1,0 +1,72 @@
+# ============================================================================
+# Imagem Spark 3.5 + PySpark + Delta Lake 3.1 + driver JDBC PostgreSQL
+# ============================================================================
+# Estratégia: começamos da imagem oficial Apache Spark (suporte ARM nativo
+# desde 3.5) e adicionamos Delta + driver JDBC.
+#
+# Versões escolhidas (todas estáveis em 2024-2026):
+#   Spark 3.5.1    -> compatível com Delta 3.1.0 (precisa Spark >= 3.5)
+#   Delta 3.1.0    -> versão estável que suporta Spark 3.5
+#   PostgreSQL JDBC 42.7.3 -> driver oficial, JDK 8+
+#
+# Atenção a quem for atualizar: ver a tabela de compatibilidade em
+# https://docs.delta.io/latest/releases.html
+# ============================================================================
+
+FROM apache/spark:3.5.1-python3
+
+USER root
+
+ARG DELTA_VERSION=3.1.0
+ARG SCALA_VERSION=2.12
+ARG POSTGRES_JDBC_VERSION=42.7.3
+
+# ----------------------------------------------------------------------------
+# JARs necessários para o Spark
+# ----------------------------------------------------------------------------
+# Por que vão para $SPARK_HOME/jars/ em vez de --packages no spark-submit?
+# Para o pipeline rodar offline e startar instantaneamente. --packages baixaria
+# tudo via Ivy a cada execução, o que é lento e exige internet.
+# ----------------------------------------------------------------------------
+
+RUN cd /opt/spark/jars && \
+    curl -sSLO https://repo1.maven.org/maven2/io/delta/delta-spark_${SCALA_VERSION}/${DELTA_VERSION}/delta-spark_${SCALA_VERSION}-${DELTA_VERSION}.jar && \
+    curl -sSLO https://repo1.maven.org/maven2/io/delta/delta-storage/${DELTA_VERSION}/delta-storage-${DELTA_VERSION}.jar && \
+    curl -sSLO https://repo1.maven.org/maven2/org/postgresql/postgresql/${POSTGRES_JDBC_VERSION}/postgresql-${POSTGRES_JDBC_VERSION}.jar && \
+    echo "JARs baixados:" && ls -la delta-* postgresql-*
+
+# ----------------------------------------------------------------------------
+# Dependências Python
+# ----------------------------------------------------------------------------
+# delta-spark é o pacote pip que expõe a API DeltaTable do PySpark.
+# pytest + pytest-spark facilitam testes com SparkSession fixture.
+# ----------------------------------------------------------------------------
+
+RUN pip install --no-cache-dir \
+    "delta-spark==${DELTA_VERSION}" \
+    "pyspark==3.5.1" \
+    "psycopg[binary]==3.1.18" \
+    "pytest==8.1.1" \
+    "pytest-spark==0.6.0"
+
+# ----------------------------------------------------------------------------
+# Configuração default do Spark com Delta Lake habilitado
+# ----------------------------------------------------------------------------
+# Estas configs evitam que o candidato precise repeti-las em cada job.
+# Em produção, viriam do Glue Job Parameters ou spark-defaults.conf.
+# ----------------------------------------------------------------------------
+
+RUN mkdir -p /opt/spark/conf && \
+    echo "spark.sql.extensions=io.delta.sql.DeltaSparkSessionExtension" >> /opt/spark/conf/spark-defaults.conf && \
+    echo "spark.sql.catalog.spark_catalog=org.apache.spark.sql.delta.catalog.DeltaCatalog" >> /opt/spark/conf/spark-defaults.conf && \
+    echo "spark.driver.memory=2g" >> /opt/spark/conf/spark-defaults.conf && \
+    echo "spark.executor.memory=2g" >> /opt/spark/conf/spark-defaults.conf && \
+    echo "spark.sql.shuffle.partitions=8" >> /opt/spark/conf/spark-defaults.conf
+
+# Garante que /workspace existe
+RUN mkdir -p /workspace/output && chown -R 185:185 /workspace
+
+# Volta para o usuário Spark padrão
+USER 185
+
+WORKDIR /workspace

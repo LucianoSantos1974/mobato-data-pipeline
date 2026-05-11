@@ -1,0 +1,40 @@
+# Saída do pipeline (Delta Lake) — não comitar
+/output/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.docker-data/
+
+# Terraform (caso o candidato adicione)
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+*.tfvars
+!example.tfvars
+
+# Credenciais — NUNCA comitar (mesmo de Docker local)
+.env
+.env.local
+*.pem
+*.key
