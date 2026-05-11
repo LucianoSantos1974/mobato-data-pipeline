@@ -228,6 +228,7 @@ A lógica permite reprocessamento completo das tabelas mantendo consistência do
 ---
 
 # Como Executar
+Os comandos abaixo devem ser executados via terminal na raiz do projeto após realizar o clone do repositório.
 
 ## Subir ambiente
 
